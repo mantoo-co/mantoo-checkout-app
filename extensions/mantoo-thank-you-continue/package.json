@@ -1,0 +1,19 @@
+{
+  "name": "mantoo-thank-you-continue",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@preact/signals": "^2.3.x",
+    "preact": "^10.10.x"
+  },
+  "devDependencies": {
+    "@shopify/ui-extensions": "^2025.10.2",
+    "@shopify/ui-extensions-react": "^2025.7.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}

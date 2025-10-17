@@ -1,0 +1,17 @@
+api_version = "2024-10" # o 2025-10 si ya estás en latest
+
+[[extensions]]
+uid = "d2f3f7ba-c98f-d77d-14a8-17b78103a557b3c8aa44"
+type = "ui_extension"
+name = "mantoo-thank-you-continue"
+handle = "mantoo-thank-you-continue"
+
+  # Thank you page
+  [[extensions.targeting]]
+  target = "purchase.thank-you.block.render"
+  module = "./src/ThankYouContinue.jsx"  # o .jsx si usas JS
+
+  # Order status page (superficie de Customer Accounts)
+  [[extensions.targeting]]
+  target = "customer-account.order-status.block.render"
+  module = "./src/OrderStatusContinue.jsx"
